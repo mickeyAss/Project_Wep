@@ -249,7 +249,7 @@ width: 800px;
         style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr; grid-gap: 10px; height: 470px; align-items: center;">
         <div *ngFor="let item of this.avatar">
 
-            <img style="width: 160px; height: 160px; border-radius: 50%; box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75); cursor: pointer;"
+            <img style="width: 160px; height: 160px; border-radius: 50%; box-shadow: 0px 0px 10px 0px rgba(0, 0, 0, 0.75); cursor: pointer; object-fit: cover   ;"
                 src="{{item.aimg}}" (click)="onImageClick(item.aimg)">
 
         </div>

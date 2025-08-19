@@ -196,13 +196,13 @@
               <p style="font-size: 15px;">1 / (1 + 10^((Opponent Score - Player Score) / 400)) = Expected </p>
               <p style="font-size: 15px; color: #000000;">Old Score + K * (1 - Expected) = Elo Rating
               <div style="display: flex; justify-content: center;">
-                <p style="height: 10px;">เทียบสูตร</p>
+                <p style="height: 10px;">เทียบค่าลงสุตร</p>
               </div>
               <p style="font-size: 15px;">K = {{selectedImage.kkk}} </p>
               <p style="font-size: 15px;"> 1 / (1 + 10^(({{selectedImage.scorelose}} - {{selectedImage.score}}) / 400))
                 =
                 {{selectedImage.winnerExpectedScore}}</p>
-              <p style="font-size: 15px; color: #000000;">{{selectedImage.score}} + K * (1 -
+              <p style="font-size: 15px; color: #000000;">{{selectedImage.score}} + {{selectedImage.kkk}} * (1 -
                 {{selectedImage.winnerExpectedScore}}) = {{selectedImage.total_score}}</p>
             </div>
           </div>
